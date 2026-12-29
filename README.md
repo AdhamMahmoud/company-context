@@ -1,2 +1,23 @@
-# company-context
-A Claude skill that finds where your company files disagree, interviews you, and writes a small context for AI.
+# System الـ context بتاع شركتك
+
+بيقرا ملفات شركتك، يطلع الأسئلة اللي ليها أكتر من إجابة، يعمل معاك interview، ويكتبلك خريطة واحدة وصفحة لكل Team.
+
+## قبل ما تبدأ
+- جهّز الملفات اللي فريقك بيستخدمها فعلًا: الأسعار، العروض، العقد، السياسات.
+- شيل المرتبات، والأرقام السرية، وبيانات العملاء الشخصية.
+
+## التركيب على Claude
+1. من Settings ثم Capabilities، اتأكد إن Code execution and file creation شغالة.
+2. افتح صفحة Plugins (أو Customize ثم Skills)، ودوس Add أو +، واختار رفع plugin أو skill.
+3. ارفع الملف company-context.zip زي ما هو.
+
+## التشغيل
+افتح chat جديد، ارفع ملفاتك، واكتب:
+> ابني الـ context بتاع شركتي
+
+جاوب على الأسئلة، سؤال سؤال. «مش عارف» إجابة مقبولة.
+
+## بعد ما يخلص
+- صلّح الملفات المكتوبة في fix-these.
+- اعمل Project على Claude أو ChatGPT، وارفع باقي الفولدر فيه، وحط الجملة اللي هيديهالك في التعليمات.
+- كل شهر، شغّله تاني على الملفات اللي اتغيرت.
