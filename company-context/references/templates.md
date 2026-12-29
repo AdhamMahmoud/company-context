@@ -1,30 +1,40 @@
 # Templates
-Keep the headings, translate them to the person's language, drop any that would be empty.
+Translate the headings to the person's language. Drop a heading that would be empty.
 
-## START-HERE.md
-# <Company>: start here
-Read this first. Open only the files named. No answer here: say so and name the owner.
+## COMPANY.md
+# <Company or the owner's line of work>
+**What we sell:** <item: price>, or "prices are in <file>"
+**Who buys:** ...
+**How we talk:** <two or three habits from their real reply> · Never: ...
 
-| Question | Where the answer is | Owner | Last checked |
+| Customers ask | Our answer | Exception | Source |
 |---|---|---|---|
+(drop Source when there are no files)
 
-**Do not answer alone:** <question>: ask <owner>
-Undecided rows say "not decided" and leave Last checked empty.
+**From order to end:** step → step → step · gets stuck at: ...
+**Waits for the owner:** ...
+**Not decided yet:** <question>
 
-## company.md
-# <Company>
-What we do · Who we serve · What we sell (link the price file, do not copy prices) · Rules for every team (with source) · Our words, only ones they explained
+| Need | File |
+|---|---|
+(only when there are files)
 
-## teams/<team>.md
-# <Team>
-**Rules:** <rule> (source: <file or name>)
-**Exceptions:** <when> → <what we do> because <why> · decided by <name> (source: <file or answer>)
-**We hand over:** to <team>: <what they must know>
+## <role>.md
+# <Role>
+**Job:** one sentence.
+**Reads:** COMPANY: <the parts it needs> · <file>
+**How it works:** 3 to 5 short steps, in this business's own terms
+**Waits for the owner:** ...
+**First task today:** what comes out of it.
+> <Role>: <message ready to paste, with [brackets] only for what the owner must add>
 
-## open-questions.md
-| Question | Why it is open | Who should decide |
-|---|---|---|
+What each role does:
+- Sales: turns an enquiry into a reply or an offer, and drafts the follow-up.
+- Support: drafts the answer to a customer's question or complaint from the rules and exceptions.
+- Marketing: drafts a post or message from what customers really ask.
+- Operations: turns a confirmed order into its steps and dates, and names what is missing.
+- Daily summary: the owner pastes the day's messages or notes; it returns what is done, what is stuck, and what needs a decision.
 
 ## fix-these.md
-| File | Wrong line | What is right | Who fixes it |
-|---|---|---|---|
+| File | Wrong line | What is right |
+|---|---|---|
