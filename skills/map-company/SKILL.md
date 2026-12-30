@@ -1,6 +1,6 @@
 ---
 name: map-company
-description: Turns a business owner's pile of files into one map an AI answers from. Reads the files, interviews the owner about what they do not answer, writes CLAUDE.md as the main page plus a page for each team and a check, then puts it to work in Claude, ChatGPT or Codex, including a Project they already have. Use when someone wants to map, organise or explain their company to AI, build a company brain or company context, stop AI from giving different answers from their files, set up a Project for their business, or update a map made here. Works in any language, Arabic included («اعمل خريطة لشركتي», «عقل الشركة»).
+description: Turns a business owner's pile of files into one map an AI answers from. Reads the files, interviews the owner about what they do not answer, writes CLAUDE.md as the main page plus a page for each team they really have, under any name, and a check, then puts it to work in Claude, ChatGPT or Codex, including a Project they already have. Use when someone wants to map, organise or explain their company to AI, build a company brain or company context, stop AI from giving different answers from their files, set up a Project for their business, or update a map made here. Works in any language, Arabic included («اعمل خريطة لشركتي», «عقل الشركة»).
 ---
 
 # Map the company
@@ -20,7 +20,7 @@ Find out where the files are:
 - **They attached files:** use those.
 - **Nothing yet:** ask once for the folder or the files, and say it also works without any. No files: go straight to the interview.
 
-A map made here already exists (a `CLAUDE.md` that points to pages in `company/`): ask what changed, change only that line on the one page that holds it, run the proof again for that page, and stop there.
+A map made here already exists (a `CLAUDE.md` that points to pages in `company/`): ask what changed, change only that line on the one page that holds it, run the proof again for that page, and stop there. A team was added or renamed: use `shape-teams`.
 
 ## B. Read everything first
 Open every file you can read, each on its own, so its text and its name stay together. For each one keep: what it holds, which team uses it, its date, and whether another file says the same or the opposite. Compare exact copies by their content, not by their name.
@@ -53,3 +53,6 @@ After their yes: copy the old page to `company/previous-CLAUDE.md`, add the map 
 
 ## F. Prove it, then put it to work
 Follow sections 3 and 4 of the interview page. Always ask where they will use it, and whether they already have a Project there, before you give any steps.
+
+## The other skills here
+This one runs the whole job. When they need only one part, or a part gets long, use the skill made for it: `shape-teams` (many teams, branches, their own names), `settle-conflicts` (files that disagree), `who-decides` (limits and approvals), `organize-folders`, `job-skill`, `check-privacy` (before anything is uploaded), `test-map`, `put-to-work`, `brief-a-task` and `keep-current` (after today). Come back here after it. If they are not installed, this page and the interview page are enough.

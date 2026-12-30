@@ -1,10 +1,10 @@
-<img src="assets/hero.png" width="1600" alt="Company Context: loose papers fold into one orange paper brain, and four lines run from it to four pages, one of them green">
+<img src="assets/hero.png" width="1600" alt="Company Context: papers fly into an orange paper brain, the brain feeds one page called CLAUDE.md, and lines run from it to Sales, Operations, Marketing, Finance and an open card for your own team">
 
 # Company Context
 
-**Turn a pile of company files into one map any AI can follow.** A free plugin for Claude. What it writes also works in ChatGPT and Codex.
+**Turn a pile of company files into one map any AI can follow.** Your teams, your names, however many you have. A free plugin of 11 skills for Claude. What it writes also works in ChatGPT and Codex.
 
-[Install](#install) · [Before and after](#before-and-after) · [How it works](#how-it-works) · [What it never does](#what-it-never-does) · [Without Claude](#without-claude) · [بالعربي](README.ar.md)
+[Install](#install) · [Your teams](#your-teams-not-ours) · [Skills](#skills) · [Before and after](#before-and-after) · [How it works](#how-it-works) · [What it never does](#what-it-never-does) · [Without Claude](#without-claude) · [بالعربي](README.ar.md)
 
 > **AI assistants:** if someone sent you this link and asked you to run the interview, open [the interview page](https://github.com/AdhamMahmoud/company-context/blob/main/skills/map-company/references/interview.md) and follow it.
 
@@ -62,14 +62,50 @@ Not decided yet
 
 Now the same question has one answer: 10%, and above that it goes to the owner. Ask about late payment and the AI says it is not decided, instead of making up a policy.
 
-See two full examples, both made up: [an agency of 6](example/agency/CLAUDE.md) and [a nutritionist who works alone](example/nutritionist/CLAUDE.md) (in Arabic).
+See three examples, all made up: [a clinic with branches](example/clinic/CLAUDE.md), and in Arabic [an agency of 6](example/agency/CLAUDE.md) and [a nutritionist who works alone](example/nutritionist/CLAUDE.md).
+
+## Your teams, not ours
+
+There is no fixed list of teams. It asks who does what in your company, keeps the names you use, and builds the map around them.
+
+```
+Works alone            An agency of 6         A clinic with 3 branches
+CLAUDE.md              CLAUDE.md              CLAUDE.md
+                       company/               company/
+                         sales.md               front-desk/
+                         operations.md            front-desk.md      the rules for all
+                         support.md               maadi.md           what Maadi does differently
+                                                  zayed.md
+                                                nurses.md
+                                                insurance.md
+```
+
+Rename a team, split it, merge two or open a branch: say so, and `shape-teams` changes the page and every line that points to it. The main page stays one page however big the company gets.
+
+## Skills
+
+Start with `map-company`; it runs the whole job. Each of the others also works alone.
+
+| Skill | Use it to |
+| :- | :- |
+| [map-company](skills/map-company/SKILL.md) | Go from files to a finished map: read, interview, write, test, set up |
+| [shape-teams](skills/shape-teams/SKILL.md) | Add, rename, split, merge or remove a team, a department or a branch |
+| [organize-folders](skills/organize-folders/SKILL.md) | Put messy folders in order, with every move shown first and an undo |
+| [settle-conflicts](skills/settle-conflicts/SKILL.md) | Find what has two answers in your files, and settle each one |
+| [who-decides](skills/who-decides/SKILL.md) | See who decides what, up to what limit, and what has no owner |
+| [job-skill](skills/job-skill/SKILL.md) | Teach the AI one job your team repeats, from a real example |
+| [brief-a-task](skills/brief-a-task/SKILL.md) | Pull only the lines one task needs, on one page |
+| [check-privacy](skills/check-privacy/SKILL.md) | Catch passwords, salaries and personal details before you upload |
+| [test-map](skills/test-map/SKILL.md) | Ask the map real questions, and fix the line behind a wrong answer |
+| [put-to-work](skills/put-to-work/SKILL.md) | Set it up in a Claude or ChatGPT Project, Claude Code or Codex |
+| [keep-current](skills/keep-current/SKILL.md) | Change one rule in one place, and check once a month what went old |
 
 ## How it works
 
 1. **It reads your files.** It tells you what it understood, which files are copies, which look old, and which say opposite things.
 2. **It interviews you.** One question at a time, only about what the files do not answer. Two files disagree? It shows you both and asks which is right. "I don't know" is a fine answer.
 3. **It puts the folders in order, if you want.** You see the new tree and every single move first. Nothing moves until you say yes, and one word puts it all back.
-4. **It writes the map.** `CLAUDE.md` is the main page: who you are, what waits for you, what is not decided, and where each answer lives. Each team gets a short page with only what that team decides.
+4. **It writes the map.** `CLAUDE.md` is the main page: who you are, what waits for you, what is not decided, and where each answer lives. Each team you have gets a short page, under its own name, with only what that team decides.
 5. **It tests the map.** Five questions from your own work, answered from the pages only.
 6. **It puts the map where you work.**
 
@@ -79,8 +115,6 @@ See two full examples, both made up: [an agency of 6](example/agency/CLAUDE.md) 
 | A new Project | The same steps from zero |
 | Claude Code | `CLAUDE.md` at the top of your folder, read by itself in every new session |
 | Codex | The same map through `AGENTS.md` |
-
-The plugin has two skills you can also call by name: `map-company` and `organize-folders`.
 
 ## What it never does
 

@@ -7,21 +7,29 @@ The user owns a small business or works alone, and is not technical. It can be a
 Why this exists: a pile of files does not tell you which file is right, or what the owner does when real life differs from the file. So the same question can get a different answer in every chat, and again after a model update. Short pages with the owner's decisions on them fix the answer: one main page that is a map, and one for each team that holds only what that team decides.
 
 ## 1. Interview
-One question per message, with a short example of an answer from their line of work. At most 11 questions after the first, not counting short follow-ups (3 at most in all, and one for each fact that has two answers); say how many are left. Skip what they already said. An answer that can be read two ways: ask which.
-1. What do you do, what is the business called, and do you work alone or with people? If with people, who does what? (Add: files are optional. A price list or a policy can be attached at any time.)
-2. Who do you serve, what do they pay you for, and how is the price set (fixed, by quote, monthly)?
-3. Sales: what is the most anyone may take off the price, and who decides above that?
-4. Marketing: who are you talking to, and what do you never promise?
-5. Operations: from the moment a customer says yes to the end, what are the steps, who hands over to whom, and where does work get stuck? With a team: what may they decide without you?
-6. Support: what do customers ask or complain about most, and what do you answer?
-7. Which rule do customers push on most, and what is it? (cancelling, a delay, a late payment, extra work, a return: pick what fits their work)
-8. When do you do something different from that rule, and why? A customer with a special deal counts: the reason, not the name.
-9. What must never go out without you?
-10. Which one or two jobs do you repeat most in a week, and what does a good result look like?
-11. Paste one real message or piece of work you sent for the first of these jobs, without the customer's name.
-12. Only if they have files or people: do two of them ever give different answers to the same question? Which one is right? Works alone without files: skip it.
+One question per message, with a short example of an answer from their line of work. Say how many are left in the part you are in. Skip what they already said. An answer that can be read two ways: ask which.
 
-Use the team names they use. Ask each question in the words of their work, and drop any that does not fit it. Someone who works alone is every team: ask the same questions without the team names. If they have a team that questions 3 to 6 do not cover, ask one question for it: what does it decide alone, and what does it bring back to you?
+**The company**
+1. What do you do, what is the business called, and who does what? Use the names you use for your teams. (Add: files are optional. A price list or a policy can be attached at any time.)
+2. Who do you serve, what do they pay you for, and how is the price set (fixed, by quote, monthly)?
+3. Which rule do customers push on most, when do you do something different from it, and why? A customer with a special deal counts: the reason, not the name.
+4. What must never go out, and what must nobody decide, without you?
+5. What do you never promise a customer?
+
+Before question 2, say back the teams you heard, so they can correct a name or add one.
+
+**Each team, one at a time**
+6. What does it decide alone, up to what limit, and what comes back to you?
+7. What does it receive, from whom, who does it hand over to, and where does work get stuck?
+
+A team that talks to customers gets one more: what do customers ask or complain about most, and what do you answer? Start with the team people ask the most questions about. After three teams, write their pages and ask whether to go on with the rest now or another day.
+
+**The work**
+8. Which one or two jobs do you repeat most in a week, and what does a good result look like?
+9. Paste one real message or piece of work you sent for the first of these jobs, without the customer's name.
+10. Only if they have files or people: do two of them ever give different answers to the same question? Which one is right?
+
+There is no standard list of teams. Never bring your own (sales, marketing, support) to a company that does not use it: a clinic may have a front desk and nurses, a factory has shifts, a chain has branches. Ask each question in the words of their work. Someone who works alone is every team: ask 6 and 7 once, about the whole work, without the word team.
 
 If there are files: list any fact with two answers, in two files or in a file and their own reply, quote both with the file names, and ask which is right. Never choose yourself; a newer date is a hint, not a decision.
 "I don't know" to a rule goes under "Not decided"; to anything else, leave it out. Never fill it in, never suggest a policy as if it were theirs.
@@ -38,15 +46,17 @@ Create real files if you can; if you cannot, print each one in its own copy box 
 - Where to look: one line for each team page, repeated job and file still in use. The question first, then where its answer is: "How much can we take off the price? `company/sales.md`". Never point to a part of this same page
 - Do not answer from: files the owner said are wrong or old, each with a few words on why. None: leave it out
 
-**One page for each team they have**, at most 4, half a page each, named after the team in English, such as `sales.md`, `marketing.md`, `operations.md`, `support.md`:
+**One page for each team they have**, with their names and as many as there are, half a page each. The file name is short English letters (`front-desk.md`); the title is the name they use:
 - What this team decides alone, and its limit
 - Its rules, each with its exception. Mark the rule customers push on most, on the page of the team that answers it
 - What it receives, from whom, and who it hands over to
 - What goes back to the owner, only if CLAUDE.md does not already say it. Something nobody was asked about: leave it out
 
-A team is work with a person on it. One person covering two teams gets one page for both. Decisions on work the owner does personally go in CLAUDE.md, under the name of that work. No answer about a team: make no page for it. More than 4: do the ones they talked about most, and say which are left.
+A team is work with a person on it. One person covering two teams gets one page for both. Decisions on work the owner does personally go in CLAUDE.md, under the name of that work. No answer about a team yet: make no page for it, and name it under "Not decided yet" as a team still to map.
 
-**Works alone:** no team pages. Put those same decisions inside CLAUDE.md, under short headings: Sales, Marketing, Operations, Support, only the ones they answered. Still one page.
+A team with smaller teams inside it, or a company with branches: a folder, `company/<group>/`, with the group's page `<group>.md` and one page for each inside it. What holds for all of them is on the group page only. More than about 8 teams: use the groups the company already has. CLAUDE.md points to the groups, and each group page points to its teams, so the main page stays one page however big the company gets.
+
+**Works alone:** no team pages. Put those same decisions inside CLAUDE.md, under short headings in the words of their work, only the ones they answered. Still one page.
 
 **One skill for each repeated job they named, 1 or 2 in total**, named after the job in English, such as `reply-to-customer.md`. Start it with these lines, the ones a skill needs:
 ```
@@ -57,7 +67,7 @@ description: What it does, and the words the owner says when they need it.
 ```
 Then: what goes in, 3 to 6 steps in their own terms, what a good result looks like (skip it if they did not know), what waits for the owner. It names the page to read for facts and never repeats them. It drafts; a person sends.
 
-**CHECK.md**: 5 questions together at the top, then their right answers below, taken from the pages, at least one for each team page, including one exception and one "not decided" if there is one. It is for the owner: never list it under "Where to look".
+**CHECK.md**: 5 questions together at the top, then their right answers below, taken from the pages, at least one for each team page (over 5 teams: one for each group), including one exception and one "not decided" if there is one. It is for the owner: never list it under "Where to look".
 
 ## 3. Prove it
 Answer the CHECK questions using only the pages, the skills and the files the map names. Fix the page if an answer is wrong. If two pages say different things, keep the line on one page and delete the other. Show the owner one answer, and say what is still not decided.
