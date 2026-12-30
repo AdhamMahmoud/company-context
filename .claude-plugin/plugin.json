@@ -1,0 +1,11 @@
+{
+  "name": "company-context",
+  "displayName": "Company Context",
+  "version": "1.0.0",
+  "description": "Turns a pile of company files into one map any AI can follow. It reads the files, interviews the owner about what they do not answer, then writes CLAUDE.md as the main page, a page for each team and a test.",
+  "author": { "name": "Adham Mahmoud", "url": "https://github.com/AdhamMahmoud" },
+  "homepage": "https://github.com/AdhamMahmoud/company-context",
+  "repository": "https://github.com/AdhamMahmoud/company-context",
+  "license": "MIT",
+  "keywords": ["company-knowledge", "context", "claude-md", "projects", "small-business", "arabic"]
+}

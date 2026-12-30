@@ -1,0 +1,13 @@
+{
+  "name": "company-context",
+  "description": "One plugin: turn a pile of company files into one map any AI can follow.",
+  "owner": { "name": "Adham Mahmoud" },
+  "plugins": [
+    {
+      "name": "company-context",
+      "source": "./",
+      "description": "Reads your company files, interviews you, and writes the one map Claude, ChatGPT or Codex answers from.",
+      "category": "productivity"
+    }
+  ]
+}
